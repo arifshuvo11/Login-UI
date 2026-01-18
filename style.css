@@ -1,0 +1,165 @@
+/* -------- FONT SETUP (OTF) -------- */
+@font-face {
+  font-family: "Proxima";
+  src: url("fonts/ProximaNova-Regular.otf");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Proxima";
+  src: url("fonts/ProximaNova-Semibold.otf");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Proxima";
+  src: url("fonts/ProximaNova-Bold.otf");
+  font-weight: 700;
+}
+
+/* -------- GLOBAL -------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+  background: linear-gradient(90deg, #0a9b55, #8fd400);
+}
+
+/* -------- LEFT -------- */
+.left {
+  width: 50%;
+  display: flex;
+  justify-content: center;   /* horizontal center */
+  align-items: center;       /* vertical center */
+}
+
+.left-content {
+  width: 420px;
+  color: white;
+  text-align: center;
+}
+
+.left h1 {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+/* INPUT */
+.input-group {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 30px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.icon-box {
+  background: #ffc400;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-box img {
+  width: 18px;
+}
+
+.input-group input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 14px;
+  font-size: 14px;
+}
+
+.eye {
+  width: 18px;
+  margin-right: 15px;
+  opacity: 0.6;
+}
+
+/* ROW */
+.row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin: 10px 0 25px;
+}
+
+.row a {
+  color: white;
+  text-decoration: none;
+}
+
+/* BUTTON */
+.btn {
+  width: 100%;
+  border: none;
+  padding: 14px;
+  border-radius: 30px;
+  background: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* TEXTS */
+.signup, .or, .terms {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.signup a,
+.terms a {
+  color: #ffc400;
+  text-decoration: none;
+}
+
+/* SOCIAL */
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.circle {
+  width: 36px;
+  height: 36px;
+  background: white;
+  color: black;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+/* -------- RIGHT -------- */
+.right {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  padding: 80px;
+  color: white;
+  opacity: 0.85;
+  line-height: 1.7;
+}
